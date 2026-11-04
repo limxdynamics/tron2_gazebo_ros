@@ -20,6 +20,8 @@
 
 # tron2_gazebo_ros
 
+> **TRON2 开源生态的一部分。** 上手路线和其他 TRON2 仓库：[TRON2 快速上手](https://github.com/limxdynamics/limxdynamics/blob/main/doc/quickstart_cn.md#tron2)。
+
 > **分发说明：** 本仓库的开源主副本托管于
 > [`github.com/limxdynamics/tron2_gazebo_ros`](https://github.com/limxdynamics/tron2_gazebo_ros)。
 > LimX 内部 GitLab 仅为镜像；Issue、PR 和安全报告请提交到 GitHub 仓库。

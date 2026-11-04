@@ -20,6 +20,8 @@
 
 # tron2_gazebo_ros
 
+> **Part of the TRON2 open-source ecosystem.** Where to start and the other TRON2 repositories: [TRON2 quick start](https://github.com/limxdynamics/limxdynamics/blob/main/doc/quickstart.md#tron2).
+
 > **Distribution:** the primary open-source copy of this repository is
 > hosted at
 > [`github.com/limxdynamics/tron2_gazebo_ros`](https://github.com/limxdynamics/tron2_gazebo_ros).
