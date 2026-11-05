@@ -386,7 +386,6 @@ cite the repository:
   open a [GitHub issue](https://github.com/limxdynamics/tron2_gazebo_ros/issues).
 - **Security reports:** email `contact@limxdynamics.com`; see
   [`SECURITY.md`](SECURITY.md).
-- **Company / commercial contact:** <https://www.limxdynamics.com>.
 
 ---
 

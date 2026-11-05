@@ -344,7 +344,6 @@ CI 还会在 `ros:noetic` 容器中编译完整工作空间（本仓库、`tron2
   [GitHub Issue](https://github.com/limxdynamics/tron2_gazebo_ros/issues)。
 - **安全上报：** 发送邮件至 `contact@limxdynamics.com`；详见
   [`SECURITY.md`](SECURITY.md)。
-- **公司 / 商务联系：** <https://www.limxdynamics.com>。
 
 ---
 
