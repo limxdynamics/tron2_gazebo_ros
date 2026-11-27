@@ -19,7 +19,7 @@ jobs:
     name: XML / license / binary / IP scans
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Install lint tools
         run: |
@@ -157,7 +157,7 @@ jobs:
             ros-noetic-urdf \
             libeigen3-dev liburdfdom-tools
 
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           path: src/tron2_gazebo_ros
 
